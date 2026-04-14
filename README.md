@@ -56,7 +56,7 @@ Trained on Kaggle GPU for 10 hours. The train loss started from 8.0274 and conve
 |--------|-------|-------------------|
 | Train Loss | 8.0274 | 0.3630 |
 | Val Loss | - | 0.3696 |
-| Time per Epoch | - | ~4660s (~78 min) |
+| Time per Epoch | - | ~78 min |
 
 The small gap between train and val loss (0.3630 vs 0.3696) indicates the model generalizes well and is not significantly overfitting to the training captions.
 
