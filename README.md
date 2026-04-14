@@ -71,7 +71,7 @@ The model was tested on personal photographs (Roopkund Trek and others). These i
 | ![Group photo](assets/group_photo.png) | *"A group of people pose for a photo."* |
 | ![Roopkund Trek](assets/trek.png) | *"A man poses in front of a snow covered mountains."* |
 | ![Dog photo](assets/dog.png) | *"A brown dog sits on the ground."* |
-| ![Camel riding](assets/camal_ridin.png) | *"A group of people riding camels in a desert."* |
+| ![Camel riding](assets/camel_ridin.png) | *"A group of people riding camels in a desert."* |
 | ![Motorcycle at Pangong](assets/motorcycle_mountain.png) | *"A man riding a motorcycle on a mountain."* |
 | ![Sunset over beach](assets/sunset_water.png) | *"A man is sitting on a beach with a sunset in the background."* |
 | ![Mountain trail at dusk](assets/mountain_trail.png) | *"A person on a bike riding down a dirt road."* |
